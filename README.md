@@ -1,4 +1,4 @@
-# thecablecode-com
+# thecablecode
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,140 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-thecablecode-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://thecablecode.com/
+thecablecode provides a web‑based service that decodes cable designations, designs cable constructions, and checks datasheet compliance across 71 coding systems. Founded in 2016 by Ayhan Güngör, the platform offers REST API access, an MCP server, and paid per‑call usage without requiring an account. It includes tools such as a cable designer, specification builder, and compliance checker, all powered by standards like IEC 60502, HD 603, and BS.
+
+**Areas:** Cable Design · Standards Compliance · API
+
+## thecablecode on APIs.io
+
+Everything profiled for thecablecode is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thecablecode-com/](https://apis.io/providers/thecablecode-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (32)
+
+- [thecablecode Accessories API](https://apis.io/apis/thecablecode-com/thecablecode-com-accessories-api/) — The Accessories API from thecablecode — 1 operation(s) for accessories.
+- [thecablecode Ads API](https://apis.io/apis/thecablecode-com/thecablecode-com-ads-api/) — The Ads API from thecablecode — 5 operation(s) for ads.
+- [thecablecode Burial API](https://apis.io/apis/thecablecode-com/thecablecode-com-burial-api/) — The Burial API from thecablecode — 1 operation(s) for burial.
+- [thecablecode Changelog API](https://apis.io/apis/thecablecode-com/thecablecode-com-changelog-api/) — The Changelog API from thecablecode — 1 operation(s) for changelog.
+- [thecablecode Check API](https://apis.io/apis/thecablecode-com/thecablecode-com-check-api/) — The Check API from thecablecode — 1 operation(s) for check.
+- [thecablecode Climate API](https://apis.io/apis/thecablecode-com/thecablecode-com-climate-api/) — The Climate API from thecablecode — 1 operation(s) for climate.
+- [thecablecode Commissioning API](https://apis.io/apis/thecablecode-com/thecablecode-com-commissioning-api/) — The Commissioning API from thecablecode — 1 operation(s) for commissioning.
+- [thecablecode Conduit Fill API](https://apis.io/apis/thecablecode-com/thecablecode-com-conduit-fill-api/) — The Conduit Fill API from thecablecode — 1 operation(s) for conduit fill.
+- [thecablecode Convert API](https://apis.io/apis/thecablecode-com/thecablecode-com-convert-api/) — The Convert API from thecablecode — 1 operation(s) for convert.
+- [thecablecode Decode API](https://apis.io/apis/thecablecode-com/thecablecode-com-decode-api/) — The Decode API from thecablecode — 2 operation(s) for decode.
+- [thecablecode Degas API](https://apis.io/apis/thecablecode-com/thecablecode-com-degas-api/) — The Degas API from thecablecode — 1 operation(s) for degas.
+- [thecablecode Design API](https://apis.io/apis/thecablecode-com/thecablecode-com-design-api/) — The Design API from thecablecode — 2 operation(s) for design.
+- [thecablecode Drum API](https://apis.io/apis/thecablecode-com/thecablecode-com-drum-api/) — The Drum API from thecablecode — 2 operation(s) for drum.
+- [thecablecode Economic API](https://apis.io/apis/thecablecode-com/thecablecode-com-economic-api/) — The Economic API from thecablecode — 1 operation(s) for economic.
+- [thecablecode Electrical API](https://apis.io/apis/thecablecode-com/thecablecode-com-electrical-api/) — The Electrical API from thecablecode — 1 operation(s) for electrical.
+- [thecablecode Equivalence API](https://apis.io/apis/thecablecode-com/thecablecode-com-equivalence-api/) — The Equivalence API from thecablecode — 1 operation(s) for equivalence.
+- [thecablecode Equivalents API](https://apis.io/apis/thecablecode-com/thecablecode-com-equivalents-api/) — The Equivalents API from thecablecode — 1 operation(s) for equivalents.
+- [thecablecode Extract API](https://apis.io/apis/thecablecode-com/thecablecode-com-extract-api/) — The Extract API from thecablecode — 1 operation(s) for extract.
+- [thecablecode Fire Class API](https://apis.io/apis/thecablecode-com/thecablecode-com-fire-class-api/) — The Fire Class API from thecablecode — 1 operation(s) for fire class.
+- [thecablecode Glossary API](https://apis.io/apis/thecablecode-com/thecablecode-com-glossary-api/) — The Glossary API from thecablecode — 2 operation(s) for glossary.
+- [thecablecode Health API](https://apis.io/apis/thecablecode-com/thecablecode-com-health-api/) — The Health API from thecablecode — 1 operation(s) for health.
+- [thecablecode Iec60287 API](https://apis.io/apis/thecablecode-com/thecablecode-com-iec60287-api/) — The Iec60287 API from thecablecode — 1 operation(s) for iec60287.
+- [thecablecode Laying Guide API](https://apis.io/apis/thecablecode-com/thecablecode-com-laying-guide-api/) — The Laying Guide API from thecablecode — 2 operation(s) for laying guide.
+- [thecablecode MCP API](https://apis.io/apis/thecablecode-com/thecablecode-com-mcp-api/) — The Mcp API from thecablecode — 1 operation(s) for mcp.
+- [thecablecode Not Equivalent API](https://apis.io/apis/thecablecode-com/thecablecode-com-not-equivalent-api/) — The Not Equivalent API from thecablecode — 1 operation(s) for not equivalent.
+- [thecablecode Overhead API](https://apis.io/apis/thecablecode-com/thecablecode-com-overhead-api/) — The Overhead API from thecablecode — 1 operation(s) for overhead.
+- [thecablecode Prep API](https://apis.io/apis/thecablecode-com/thecablecode-com-prep-api/) — The Prep API from thecablecode — 1 operation(s) for prep.
+- [thecablecode Pull API](https://apis.io/apis/thecablecode-com/thecablecode-com-pull-api/) — The Pull API from thecablecode — 1 operation(s) for pull.
+- [thecablecode Spec API](https://apis.io/apis/thecablecode-com/thecablecode-com-spec-api/) — The Spec API from thecablecode — 2 operation(s) for spec.
+- [thecablecode Stats API](https://apis.io/apis/thecablecode-com/thecablecode-com-stats-api/) — The Stats API from thecablecode — 1 operation(s) for stats.
+- [thecablecode Tender API](https://apis.io/apis/thecablecode-com/thecablecode-com-tender-api/) — The Tender API from thecablecode — 2 operation(s) for tender.
+- [thecablecode Tray API](https://apis.io/apis/thecablecode-com/thecablecode-com-tray-api/) — The Tray API from thecablecode — 1 operation(s) for tray.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [thecablecode Agentic Access](https://apis.io/agentic-access/thecablecode-com/thecablecode-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [thecablecode API Rules](https://apis.io/rules/thecablecode-com/thecablecode-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [thecablecode Domain Security](https://apis.io/security/thecablecode-com/thecablecode-com-domain-security/)
+- [thecablecode Vulnerability Disclosure](https://apis.io/security/thecablecode-com/thecablecode-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [thecablecode Plans Pricing](https://apis.io/plans/thecablecode-com/thecablecode-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://thecablecode.com/)
+- [Documentation](https://thecablecode.com/guides)
+- [API reference](https://thecablecode.com/developers)
+- [Pricing](https://thecablecode.com/pricing)
+- [Privacy policy](https://thecablecode.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 42.5** — developing · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 45.9 |
+| Contract governance | 65.5 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 49.5 |
+
+**Agent readiness 29.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thecablecode-com/](https://apis.io/providers/thecablecode-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for thecablecode: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/thecablecode-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
